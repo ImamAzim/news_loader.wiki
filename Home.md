@@ -1,5 +1,6 @@
 todo:
-* replace credential with json file
-* executable to configure and customize
+* put credentrials, webdav links and comics link in a conf file (TOML?)
 * deb package
+ * wirh a cron job
+ * put conf files
 * release page
